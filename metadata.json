@@ -1,0 +1,6 @@
+{
+  "name": "Roast & Ritual",
+  "description": "A Little Pause. A Better Day. Discover freshly brewed specialty coffee, thoughtfully crafted flavours, and a warm welcoming café experience at Roast & Ritual.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
